@@ -6,6 +6,16 @@ A small always-on-top gadget you can drag like a desktop icon, with a 7-segment 
 
 **Copyright Fred Zarma 2026** — zarma@sylm.info
 
+## Screenshots
+
+ZTime stays visible while gaming or working:
+
+![ZTime while gaming](promo/ztime-jeu-en-1920x1080.png)
+
+![ZTime while working](promo/ztime-travail-en-1920x1080.png)
+
+French versions: [while gaming](promo/ztime-jeu-fr-1920x1080.png) · [while working](promo/ztime-travail-fr-1920x1080.png)
+
 ## Download
 
 The latest version is in [Releases](../../releases): download `ZTime Installer.exe` and run it (administrator) to install. You choose the folder, the desktop shortcut, and the Start menu shortcut.
